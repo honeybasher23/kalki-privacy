@@ -1,7 +1,7 @@
 Privacy Policy for Kalki:AI-Avatar
 Effective Date: December 8, 2026
 
-Kalki ("the App", package ID com.hanu.kalki) is a private, offline-first AI assistant. Your privacy is fundamental to how the App is built: we do not collect, transmit, store, or sell your personal data or conversations.
+Kalki:AI-Avatar "the App" is a private, offline-first AI assistant. Your privacy is fundamental to how the App is built: we do not collect, transmit, store, or sell your personal data or conversations.
 
 1. Information We Collect
 We do not collect any personal information, usage analytics, crash telemetry, device identifiers, or advertising data. The App does not require an account, login, or subscription.
@@ -30,9 +30,4 @@ Kalki:AI-Avatar does not knowingly collect personal information from anyone, inc
 7. Changes to This Privacy Policy
 We may update this Privacy Policy from time to time if the App's functionality changes. Any updates will be posted on this page with an updated effective date.
 
-8. Contact Us
-If you have any questions about this Privacy Policy, you can contact the developer at:
 
-Developer: Hanu Swarup
-
-Email: hanuswarup07@gmail.com
